@@ -1,0 +1,52 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/Player/UI/Combat/Combat.uss?fileID=7433441132597879392&amp;guid=4a8525bc396a5bf4bb75746990e4ed38&amp;type=3#Combat"/>
+    <ui:VisualElement name="container" style="flex-grow: 1;">
+        <ui:VisualElement name="top" style="flex-grow: 1; padding-top: 50px; padding-right: 50px; padding-bottom: 50px; padding-left: 50px; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0;">
+            <ui:VisualElement enabled="true" name="announcements" class="menu" style="flex-grow: 0; align-items: center; width: 75%; height: 200px; flex-shrink: 1; align-self: center; margin-top: 0; padding-top: 0;">
+                <ui:Label text="This is some default text" name="announcementText" class="menuText"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="bottom" style="flex-grow: 0; flex-direction: row; height: 400px;">
+            <ui:VisualElement name="actions" class="menu" style="flex-grow: 0; width: 20%; flex-wrap: wrap;">
+                <ui:Button text="Attack" name="action0" class="button menuText"/>
+                <ui:Button text="Summon" enabled="true" name="action1" class="button menuText"/>
+                <ui:Button text="Magic" name="action2" class="button menuText"/>
+                <ui:Button text="Items" name="action3" class="button menuText"/>
+                <ui:Button text="Defend" name="action4" class="button menuText"/>
+                <ui:Button text="Scrolls" name="action5" class="button menuText"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="enemies" class="menu" style="flex-grow: 0; flex-shrink: 0; width: 30%; flex-wrap: wrap;">
+                <ui:Button text="Bad Dude" name="enemy0" class="button menuText"/>
+                <ui:Button text="Bad Dude" name="enemy1" class="button menuText"/>
+                <ui:Button text="Bad Dude" name="enemy2" class="button menuText"/>
+                <ui:Button text="Bad Dude" name="enemy3" class="button menuText"/>
+                <ui:Button text="Bad Dude" name="enemy4" class="button menuText"/>
+                <ui:Button text="Bad Dude" name="enemy5" class="button menuText"/>
+                <ui:Button text="Bad Dude" name="enemy6" class="button menuText"/>
+                <ui:Button text="Bad Dude" name="enemy7" class="button menuText"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="party" class="menu" style="flex-grow: 0; flex-shrink: 0; width: 50%;">
+                <ui:VisualElement name="heroContainer0" style="flex-grow: 0; flex-direction: row;">
+                    <ui:Button text="Good Dude" name="hero0" class="button menuText"/>
+                    <ui:Button text="342 / 868" name="heroHp0" class="button menuText"/>
+                    <ui:ProgressBar value="22" title="" name="heroReady0" style="justify-content: center; width: 620px;"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="heroContainer1" style="flex-grow: 0; flex-direction: row;">
+                    <ui:Button text="Good Dude" name="hero1" class="button menuText"/>
+                    <ui:Button text="342 / 868" name="heroHp1" class="button menuText"/>
+                    <ui:ProgressBar value="22" title="" name="heroReady1" style="justify-content: center; width: 620px;"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="heroContainer2" style="flex-grow: 0; flex-direction: row;">
+                    <ui:Button text="Good Dude" name="hero2" class="button menuText"/>
+                    <ui:Button text="342 / 868" name="heroHp2" class="button menuText"/>
+                    <ui:ProgressBar value="22" title="" name="heroReady2" style="justify-content: center; width: 620px;"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="heroContainer3" style="flex-grow: 0; flex-direction: row;">
+                    <ui:Button text="Good Dude" name="hero3" class="button menuText"/>
+                    <ui:Button text="342 / 868" name="heroHp3" class="button menuText"/>
+                    <ui:ProgressBar value="22" title="" name="heroReady3" style="justify-content: center; width: 620px;"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
